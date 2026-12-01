@@ -2724,7 +2724,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-01T06:49:26.286149+00:00"
+      "updatedAt": "2026-12-01T16:57:44.514447+00:00"
     },
     {
       "date": "2026-11-30",
@@ -2764,7 +2764,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-01T06:49:26.286149+00:00"
+      "updatedAt": "2026-12-01T16:57:44.514447+00:00"
     },
     {
       "date": "2026-11-29",
@@ -13408,7 +13408,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-01T06:49:26.286149+00:00"
+      "updatedAt": "2026-12-01T16:57:44.514447+00:00"
     },
     {
       "date": "2026-11-24",
@@ -93418,7 +93418,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-01T06:49:26.286149+00:00",
+    "completedAt": "2026-12-01T16:57:44.514447+00:00",
     "windowStart": "2026-11-30T09:00:00+08:00",
     "windowEnd": "2026-12-01T09:00:00+08:00",
     "sources": [
@@ -93435,11 +93435,11 @@
       {
         "name": "OpenAI",
         "ok": true,
-        "count": 1433,
-        "matched": 1,
+        "count": 1434,
+        "matched": 2,
         "missingDate": 0,
         "outsideWindow": 1428,
-        "latestEntryAt": "2026-11-30T08:00:00+00:00",
+        "latestEntryAt": "2026-12-01T16:30:00+00:00",
         "feedPublishedAt": ""
       },
       {
@@ -93458,15 +93458,15 @@
         "count": 9,
         "matched": 0,
         "missingDate": 0,
-        "outsideWindow": 8,
-        "latestEntryAt": "2026-12-01T00:22:59+00:00",
+        "outsideWindow": 6,
+        "latestEntryAt": "2026-12-01T13:47:50+00:00",
         "feedPublishedAt": ""
       },
       {
         "name": "arXiv cs.AI",
         "ok": true,
-        "count": 655,
-        "matched": 298,
+        "count": 872,
+        "matched": 396,
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": "2026-12-01T00:00:00-05:00",
@@ -93475,64 +93475,61 @@
       {
         "name": "arXiv cs.CR",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 147,
+        "matched": 49,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-01T00:00:00-05:00",
         "feedPublishedAt": "Tue, 01 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.MA",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 56,
+        "matched": 23,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-01T00:00:00-05:00",
         "feedPublishedAt": "Tue, 01 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.LG",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 860,
+        "matched": 332,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-01T00:00:00-05:00",
         "feedPublishedAt": "Tue, 01 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv stat.ML",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 104,
+        "matched": 19,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-01T00:00:00-05:00",
         "feedPublishedAt": "Tue, 01 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CL",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 344,
+        "matched": 162,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-01T00:00:00-05:00",
         "feedPublishedAt": "Tue, 01 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 92,
-    "omittedForLimit": 150,
+    "newItems": 0,
+    "omittedForLimit": 0,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {
-      "2026-11-30": 1,
-      "2026-12-01": 91
-    },
+    "addedByIssue": {},
     "collectorVersion": 2,
-    "pendingItems": 298,
+    "pendingItems": 994,
     "scanStart": "2026-11-24T09:00:00+08:00",
-    "scanEnd": "2026-12-01T06:49:26.286149+00:00"
+    "scanEnd": "2026-12-01T16:57:44.514447+00:00"
   }
 }
