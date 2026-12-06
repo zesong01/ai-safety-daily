@@ -1,6 +1,49 @@
 {
   "issues": [
     {
+      "date": "2026-12-06",
+      "title": "2026-12-06 AI 研究日报",
+      "intro": "收录 Safety、Deep Learning、RL 与基座模型研究；保留原文标题与短摘要，不生成中文分析。",
+      "window": "2026-12-05 09:00 — 2026-12-06 09:00（北京时间；RSS 发布时间）",
+      "note": "自动采集不等于人工核验。arXiv 以 RSS 公告时间筛选，不把它称为首次投稿时间。",
+      "articles": [
+        {
+          "id": "feed-517bee60fcc49d40",
+          "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple o",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "METR",
+          "publishedDate": "2026-12-05",
+          "importance": 3,
+          "summary": "此条为官方 RSS 收录的相关更新，点击原文查看完整内容。",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+          "points": [
+            "RSS 发布时间：2026-12-05T16:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "Agent",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies"
+            }
+          ],
+          "automatic": true
+        }
+      ],
+      "automatic": true,
+      "updatedAt": "2026-12-06T03:54:34.833237+00:00"
+    },
+    {
       "date": "2026-12-05",
       "title": "2026-12-05 AI 研究日报",
       "intro": "收录 Safety、Deep Learning、RL 与基座模型研究；保留原文标题与短摘要，不生成中文分析。",
@@ -5489,7 +5532,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-05T22:17:49.085911+00:00"
+      "updatedAt": "2026-12-06T03:54:34.833237+00:00"
     },
     {
       "date": "2026-12-03",
@@ -8342,7 +8385,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-05T22:17:49.085911+00:00"
+      "updatedAt": "2026-12-06T03:54:34.833237+00:00"
     },
     {
       "date": "2026-12-02",
@@ -11103,7 +11146,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-05T22:17:49.085911+00:00"
+      "updatedAt": "2026-12-06T03:54:34.833237+00:00"
     },
     {
       "date": "2026-12-01",
@@ -13829,7 +13872,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-05T22:17:49.085911+00:00"
+      "updatedAt": "2026-12-06T03:54:34.833237+00:00"
     },
     {
       "date": "2026-11-30",
@@ -13869,7 +13912,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-05T22:17:49.085911+00:00"
+      "updatedAt": "2026-12-06T03:54:34.833237+00:00"
     },
     {
       "date": "2026-11-29",
@@ -104523,18 +104566,18 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-05T22:17:49.085911+00:00",
-    "windowStart": "2026-12-04T09:00:00+08:00",
-    "windowEnd": "2026-12-05T09:00:00+08:00",
+    "completedAt": "2026-12-06T03:54:34.833237+00:00",
+    "windowStart": "2026-12-05T09:00:00+08:00",
+    "windowEnd": "2026-12-06T09:00:00+08:00",
     "sources": [
       {
         "name": "METR",
         "ok": true,
-        "count": 107,
-        "matched": 2,
+        "count": 108,
+        "matched": 3,
         "missingDate": 0,
         "outsideWindow": 104,
-        "latestEntryAt": "2026-12-01T00:00:00-08:00",
+        "latestEntryAt": "2026-12-05T00:00:00-08:00",
         "feedPublishedAt": ""
       },
       {
@@ -104628,13 +104671,15 @@
         "feedPublishedAt": "Sat, 05 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 0,
+    "newItems": 1,
     "omittedForLimit": 0,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {},
+    "addedByIssue": {
+      "2026-12-06": 1
+    },
     "collectorVersion": 2,
     "pendingItems": 0,
-    "scanStart": "2026-11-28T09:00:00+08:00",
-    "scanEnd": "2026-12-05T22:17:49.085911+00:00"
+    "scanStart": "2026-11-29T09:00:00+08:00",
+    "scanEnd": "2026-12-06T03:54:34.833237+00:00"
   }
 }
