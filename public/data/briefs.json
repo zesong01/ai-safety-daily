@@ -8,7 +8,7 @@
       "note": "自动采集不等于人工核验。arXiv 以 RSS 公告时间筛选，不把它称为首次投稿时间。",
       "articles": [],
       "automatic": true,
-      "updatedAt": "2026-12-07T03:25:36.522300+00:00"
+      "updatedAt": "2026-12-07T09:22:00.990723+00:00"
     },
     {
       "date": "2026-12-06",
@@ -51,7 +51,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-07T03:25:36.522300+00:00"
+      "updatedAt": "2026-12-07T09:22:00.990723+00:00"
     },
     {
       "date": "2026-12-05",
@@ -5542,7 +5542,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-07T03:25:36.522300+00:00"
+      "updatedAt": "2026-12-07T09:22:00.990723+00:00"
     },
     {
       "date": "2026-12-03",
@@ -8395,7 +8395,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-07T03:25:36.522300+00:00"
+      "updatedAt": "2026-12-07T09:22:00.990723+00:00"
     },
     {
       "date": "2026-12-02",
@@ -11156,7 +11156,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-07T03:25:36.522300+00:00"
+      "updatedAt": "2026-12-07T09:22:00.990723+00:00"
     },
     {
       "date": "2026-12-01",
@@ -13882,7 +13882,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-07T03:25:36.522300+00:00"
+      "updatedAt": "2026-12-07T09:22:00.990723+00:00"
     },
     {
       "date": "2026-11-30",
@@ -104576,7 +104576,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-07T03:25:36.522300+00:00",
+    "completedAt": "2026-12-07T09:22:00.990723+00:00",
     "windowStart": "2026-12-06T09:00:00+08:00",
     "windowEnd": "2026-12-07T09:00:00+08:00",
     "sources": [
@@ -104623,62 +104623,62 @@
       {
         "name": "arXiv cs.AI",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 339,
+        "matched": 153,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 06 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-07T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 07 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CR",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 76,
+        "matched": 23,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 06 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-07T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 07 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.MA",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 19,
+        "matched": 8,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 06 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-07T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 07 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.LG",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 371,
+        "matched": 131,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 06 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-07T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 07 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv stat.ML",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 51,
+        "matched": 8,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 06 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-07T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 07 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CL",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 141,
+        "matched": 76,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 06 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-07T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 07 Dec 2026 00:00:00 -0500"
       }
     ],
     "newItems": 0,
@@ -104686,8 +104686,8 @@
     "mode": "rss-with-pending-cache",
     "addedByIssue": {},
     "collectorVersion": 2,
-    "pendingItems": 0,
+    "pendingItems": 272,
     "scanStart": "2026-11-30T09:00:00+08:00",
-    "scanEnd": "2026-12-07T03:25:36.522300+00:00"
+    "scanEnd": "2026-12-07T09:22:00.990723+00:00"
   }
 }
