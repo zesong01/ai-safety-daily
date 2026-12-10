@@ -2745,7 +2745,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-10T06:49:13.791198+00:00"
+      "updatedAt": "2026-12-10T14:59:33.053655+00:00"
     },
     {
       "date": "2026-12-09",
@@ -8195,7 +8195,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-10T06:49:13.791198+00:00"
+      "updatedAt": "2026-12-10T14:59:33.053655+00:00"
     },
     {
       "date": "2026-12-07",
@@ -8248,7 +8248,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-10T06:49:13.791198+00:00"
+      "updatedAt": "2026-12-10T14:59:33.053655+00:00"
     },
     {
       "date": "2026-12-05",
@@ -13739,7 +13739,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-10T06:49:13.791198+00:00"
+      "updatedAt": "2026-12-10T14:59:33.053655+00:00"
     },
     {
       "date": "2026-12-03",
@@ -112773,7 +112773,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-10T06:49:13.791198+00:00",
+    "completedAt": "2026-12-10T14:59:33.053655+00:00",
     "windowStart": "2026-12-09T09:00:00+08:00",
     "windowEnd": "2026-12-10T09:00:00+08:00",
     "sources": [
@@ -112790,11 +112790,11 @@
       {
         "name": "OpenAI",
         "ok": true,
-        "count": 1453,
+        "count": 1454,
         "matched": 1,
         "missingDate": 0,
         "outsideWindow": 1441,
-        "latestEntryAt": "2026-12-09T18:00:00+00:00",
+        "latestEntryAt": "2026-12-10T14:00:00+00:00",
         "feedPublishedAt": ""
       },
       {
@@ -112803,8 +112803,8 @@
         "count": 100,
         "matched": 0,
         "missingDate": 0,
-        "outsideWindow": 99,
-        "latestEntryAt": "2026-12-08T14:20:38+00:00",
+        "outsideWindow": 98,
+        "latestEntryAt": "2026-12-10T13:59:25+00:00",
         "feedPublishedAt": ""
       },
       {
@@ -112878,15 +112878,13 @@
         "feedPublishedAt": "Thu, 10 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 90,
-    "omittedForLimit": 272,
+    "newItems": 0,
+    "omittedForLimit": 0,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {
-      "2026-12-10": 90
-    },
+    "addedByIssue": {},
     "collectorVersion": 2,
     "pendingItems": 302,
     "scanStart": "2026-12-03T09:00:00+08:00",
-    "scanEnd": "2026-12-10T06:49:13.791198+00:00"
+    "scanEnd": "2026-12-10T14:59:33.053655+00:00"
   }
 }
