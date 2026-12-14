@@ -1,6 +1,16 @@
 {
   "issues": [
     {
+      "date": "2026-12-14",
+      "title": "2026-12-14 AI 研究日报",
+      "intro": "本窗口未收录到符合筛选条件的新增条目；这不代表全球没有相关进展。",
+      "window": "2026-12-13 09:00 — 2026-12-14 09:00（北京时间；RSS 发布时间）",
+      "note": "自动采集不等于人工核验。arXiv 以 RSS 公告时间筛选，不把它称为首次投稿时间。",
+      "articles": [],
+      "automatic": true,
+      "updatedAt": "2026-12-14T05:00:37.189842+00:00"
+    },
+    {
       "date": "2026-12-13",
       "title": "2026-12-13 AI 研究日报",
       "intro": "收录 Safety、Deep Learning、RL 与基座模型研究；保留原文标题与短摘要，不生成中文分析。",
@@ -4982,7 +4992,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-13T13:20:32.487650+00:00"
+      "updatedAt": "2026-12-14T05:00:37.189842+00:00"
     },
     {
       "date": "2026-12-11",
@@ -16120,7 +16130,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-13T13:20:32.487650+00:00"
+      "updatedAt": "2026-12-14T05:00:37.189842+00:00"
     },
     {
       "date": "2026-12-07",
@@ -120698,9 +120708,9 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-13T13:20:32.487650+00:00",
-    "windowStart": "2026-12-12T09:00:00+08:00",
-    "windowEnd": "2026-12-13T09:00:00+08:00",
+    "completedAt": "2026-12-14T05:00:37.189842+00:00",
+    "windowStart": "2026-12-13T09:00:00+08:00",
+    "windowEnd": "2026-12-14T09:00:00+08:00",
     "sources": [
       {
         "name": "METR",
@@ -120745,73 +120755,71 @@
       {
         "name": "arXiv cs.AI",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 269,
+        "matched": 97,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 13 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-14T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 14 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CR",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 46,
+        "matched": 9,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 13 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-14T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 14 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.MA",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 22,
+        "matched": 7,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 13 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-14T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 14 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.LG",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 250,
+        "matched": 81,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 13 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-14T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 14 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv stat.ML",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 40,
+        "matched": 3,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 13 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-14T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 14 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CL",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 108,
+        "matched": 53,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 13 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-14T00:00:00-05:00",
+        "feedPublishedAt": "Mon, 14 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 88,
-    "omittedForLimit": 73,
+    "newItems": 0,
+    "omittedForLimit": 0,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {
-      "2026-12-13": 88
-    },
+    "addedByIssue": {},
     "collectorVersion": 2,
-    "pendingItems": 0,
-    "scanStart": "2026-12-06T09:00:00+08:00",
-    "scanEnd": "2026-12-13T13:20:32.487650+00:00"
+    "pendingItems": 177,
+    "scanStart": "2026-12-07T09:00:00+08:00",
+    "scanEnd": "2026-12-14T05:00:37.189842+00:00"
   }
 }
