@@ -2664,7 +2664,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-16T12:01:58.024235+00:00"
+      "updatedAt": "2026-12-16T18:54:47.822015+00:00"
     },
     {
       "date": "2026-12-15",
@@ -10533,7 +10533,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-16T12:01:58.024235+00:00"
+      "updatedAt": "2026-12-16T18:54:47.822015+00:00"
     },
     {
       "date": "2026-12-11",
@@ -126249,7 +126249,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-16T12:01:58.024235+00:00",
+    "completedAt": "2026-12-16T18:54:47.822015+00:00",
     "windowStart": "2026-12-15T09:00:00+08:00",
     "windowEnd": "2026-12-16T09:00:00+08:00",
     "sources": [
@@ -126266,7 +126266,7 @@
       {
         "name": "OpenAI",
         "ok": true,
-        "count": 1471,
+        "count": 1472,
         "matched": 0,
         "missingDate": 0,
         "outsideWindow": 1450,
@@ -126279,8 +126279,8 @@
         "count": 100,
         "matched": 0,
         "missingDate": 0,
-        "outsideWindow": 94,
-        "latestEntryAt": "2026-12-15T18:01:30+00:00",
+        "outsideWindow": 93,
+        "latestEntryAt": "2026-12-16T16:00:35+00:00",
         "feedPublishedAt": ""
       },
       {
@@ -126361,6 +126361,6 @@
     "collectorVersion": 2,
     "pendingItems": 329,
     "scanStart": "2026-12-09T09:00:00+08:00",
-    "scanEnd": "2026-12-16T12:01:58.024235+00:00"
+    "scanEnd": "2026-12-16T18:54:47.822015+00:00"
   }
 }
