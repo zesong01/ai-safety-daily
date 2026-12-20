@@ -1,6 +1,52 @@
 {
   "issues": [
     {
+      "date": "2026-12-20",
+      "title": "2026-12-20 AI 研究日报",
+      "intro": "收录 Safety、Deep Learning、RL 与基座模型研究；保留原文标题与短摘要，不生成中文分析。",
+      "window": "2026-12-19 09:00 — 2026-12-20 09:00（北京时间；RSS 发布时间）",
+      "note": "自动采集不等于人工核验。arXiv 以 RSS 公告时间筛选，不把它称为首次投稿时间。",
+      "articles": [
+        {
+          "id": "feed-0864205e4e62806d",
+          "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl",
+            "foundation-models"
+          ],
+          "source": "METR",
+          "publishedDate": "2026-12-19",
+          "importance": 3,
+          "summary": "原文摘要节选：Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+          "points": [
+            "RSS 发布时间：2026-12-19T16:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "基座模型研究",
+            "Agent",
+            "Alignment",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking"
+            }
+          ],
+          "automatic": true
+        }
+      ],
+      "automatic": true,
+      "updatedAt": "2026-12-20T01:53:14.218671+00:00"
+    },
+    {
       "date": "2026-12-19",
       "title": "2026-12-19 AI 研究日报",
       "intro": "收录 Safety、Deep Learning、RL 与基座模型研究；保留原文标题与短摘要，不生成中文分析。",
@@ -5516,7 +5562,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-19T23:01:29.807594+00:00"
+      "updatedAt": "2026-12-20T01:53:14.218671+00:00"
     },
     {
       "date": "2026-12-17",
@@ -10972,7 +11018,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-19T23:01:29.807594+00:00"
+      "updatedAt": "2026-12-20T01:53:14.218671+00:00"
     },
     {
       "date": "2026-12-15",
@@ -134557,9 +134603,9 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-19T23:01:29.807594+00:00",
-    "windowStart": "2026-12-18T09:00:00+08:00",
-    "windowEnd": "2026-12-19T09:00:00+08:00",
+    "completedAt": "2026-12-20T01:53:14.218671+00:00",
+    "windowStart": "2026-12-19T09:00:00+08:00",
+    "windowEnd": "2026-12-20T09:00:00+08:00",
     "sources": [
       {
         "name": "METR",
@@ -134662,13 +134708,15 @@
         "feedPublishedAt": "Sat, 19 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 0,
+    "newItems": 1,
     "omittedForLimit": 1,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {},
+    "addedByIssue": {
+      "2026-12-20": 1
+    },
     "collectorVersion": 2,
-    "pendingItems": 1,
-    "scanStart": "2026-12-12T09:00:00+08:00",
-    "scanEnd": "2026-12-19T23:01:29.807594+00:00"
+    "pendingItems": 0,
+    "scanStart": "2026-12-13T09:00:00+08:00",
+    "scanEnd": "2026-12-20T01:53:14.218671+00:00"
   }
 }
