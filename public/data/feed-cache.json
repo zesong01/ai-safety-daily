@@ -21463,5 +21463,73 @@
     ],
     "automatic": true,
     "_published": "2026-12-22T14:02:46+00:00"
+  },
+  {
+    "id": "feed-e6aa5cacfc1151f5",
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "category": "研究",
+    "topics": [
+      "safety",
+      "rl",
+      "foundation-models"
+    ],
+    "source": "METR",
+    "publishedDate": "2026-12-22",
+    "importance": 3,
+    "summary": "原文摘要节选：Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4)…",
+    "why": "仅自动整理来源，不生成研究判断。",
+    "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+    "points": [
+      "RSS 发布时间：2026-12-22T16:00:00+08:00"
+    ],
+    "tags": [
+      "Safety",
+      "RL",
+      "基座模型研究",
+      "Agent",
+      "Alignment",
+      "AI Safety"
+    ],
+    "evidence": "自动采集 · 未人工核验",
+    "links": [
+      {
+        "label": "阅读原始来源",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment"
+      }
+    ],
+    "automatic": true,
+    "_published": "2026-12-22T00:00:00-08:00"
+  },
+  {
+    "id": "feed-bcb138e2775990be",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "category": "工程",
+    "topics": [
+      "safety"
+    ],
+    "source": "OpenAI",
+    "publishedDate": "2026-12-22",
+    "importance": 3,
+    "summary": "原文摘要节选：OpenAI uses safety cases to decide when to start or pause a training run. We explain…",
+    "why": "仅自动整理来源，不生成研究判断。",
+    "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+    "points": [
+      "RSS 发布时间：2026-12-22T20:00:00+08:00"
+    ],
+    "tags": [
+      "Safety",
+      "Alignment",
+      "AI Safety",
+      "AI Control"
+    ],
+    "evidence": "自动采集 · 未人工核验",
+    "links": [
+      {
+        "label": "阅读原始来源",
+        "url": "https://openai.com/index/openai-safety-cases-update"
+      }
+    ],
+    "automatic": true,
+    "_published": "2026-12-22T12:00:00+00:00"
   }
 ]

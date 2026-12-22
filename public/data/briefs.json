@@ -2736,7 +2736,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-22T19:15:55.219876+00:00"
+      "updatedAt": "2026-12-22T23:50:51.246266+00:00"
     },
     {
       "date": "2026-12-21",
@@ -2792,7 +2792,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-22T19:15:55.219876+00:00"
+      "updatedAt": "2026-12-22T23:50:51.246266+00:00"
     },
     {
       "date": "2026-12-19",
@@ -8310,7 +8310,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-22T19:15:55.219876+00:00"
+      "updatedAt": "2026-12-22T23:50:51.246266+00:00"
     },
     {
       "date": "2026-12-17",
@@ -13766,7 +13766,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-22T19:15:55.219876+00:00"
+      "updatedAt": "2026-12-22T23:50:51.246266+00:00"
     },
     {
       "date": "2026-12-15",
@@ -137351,15 +137351,15 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-22T19:15:55.219876+00:00",
+    "completedAt": "2026-12-22T23:50:51.246266+00:00",
     "windowStart": "2026-12-21T09:00:00+08:00",
     "windowEnd": "2026-12-22T09:00:00+08:00",
     "sources": [
       {
         "name": "METR",
         "ok": true,
-        "count": 117,
-        "matched": 5,
+        "count": 118,
+        "matched": 6,
         "missingDate": 0,
         "outsideWindow": 111,
         "latestEntryAt": "2026-12-22T00:00:00-08:00",
@@ -137368,8 +137368,8 @@
       {
         "name": "OpenAI",
         "ok": true,
-        "count": 1489,
-        "matched": 0,
+        "count": 1490,
+        "matched": 1,
         "missingDate": 0,
         "outsideWindow": 1467,
         "latestEntryAt": "2026-12-22T19:00:00+00:00",
@@ -137461,8 +137461,8 @@
     "mode": "rss-with-pending-cache",
     "addedByIssue": {},
     "collectorVersion": 2,
-    "pendingItems": 704,
+    "pendingItems": 706,
     "scanStart": "2026-12-15T09:00:00+08:00",
-    "scanEnd": "2026-12-22T19:15:55.219876+00:00"
+    "scanEnd": "2026-12-22T23:50:51.246266+00:00"
   }
 }
