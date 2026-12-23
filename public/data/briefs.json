@@ -2618,7 +2618,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-23T05:55:10.945385+00:00"
+      "updatedAt": "2026-12-23T06:51:02.088148+00:00"
     },
     {
       "date": "2026-12-22",
@@ -5412,7 +5412,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-23T05:55:10.945385+00:00"
+      "updatedAt": "2026-12-23T06:51:02.088148+00:00"
     },
     {
       "date": "2026-12-19",
@@ -10930,7 +10930,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-23T05:55:10.945385+00:00"
+      "updatedAt": "2026-12-23T06:51:02.088148+00:00"
     },
     {
       "date": "2026-12-17",
@@ -139971,7 +139971,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-23T05:55:10.945385+00:00",
+    "completedAt": "2026-12-23T06:51:02.088148+00:00",
     "windowStart": "2026-12-22T09:00:00+08:00",
     "windowEnd": "2026-12-23T09:00:00+08:00",
     "sources": [
@@ -140018,38 +140018,38 @@
       {
         "name": "arXiv cs.AI",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 492,
+        "matched": 191,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-23T00:00:00-05:00",
         "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CR",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 85,
+        "matched": 25,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-23T00:00:00-05:00",
         "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.MA",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 27,
+        "matched": 11,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-23T00:00:00-05:00",
         "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.LG",
         "ok": true,
-        "count": 950,
-        "matched": 318,
+        "count": 455,
+        "matched": 140,
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": "2026-12-23T00:00:00-05:00",
@@ -140058,33 +140058,31 @@
       {
         "name": "arXiv stat.ML",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 46,
+        "matched": 9,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-23T00:00:00-05:00",
         "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CL",
         "ok": true,
-        "count": 0,
-        "matched": 0,
+        "count": 193,
+        "matched": 80,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": null,
+        "latestEntryAt": "2026-12-23T00:00:00-05:00",
         "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 86,
-    "omittedForLimit": 304,
+    "newItems": 0,
+    "omittedForLimit": 1,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {
-      "2026-12-23": 86
-    },
+    "addedByIssue": {},
     "collectorVersion": 2,
-    "pendingItems": 318,
+    "pendingItems": 656,
     "scanStart": "2026-12-16T09:00:00+08:00",
-    "scanEnd": "2026-12-23T05:55:10.945385+00:00"
+    "scanEnd": "2026-12-23T06:51:02.088148+00:00"
   }
 }
