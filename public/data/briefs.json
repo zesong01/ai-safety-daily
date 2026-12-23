@@ -2618,7 +2618,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-23T13:40:14.994835+00:00"
+      "updatedAt": "2026-12-23T19:56:28.438512+00:00"
     },
     {
       "date": "2026-12-22",
@@ -5412,7 +5412,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-23T13:40:14.994835+00:00"
+      "updatedAt": "2026-12-23T19:56:28.438512+00:00"
     },
     {
       "date": "2026-12-19",
@@ -10930,7 +10930,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-23T13:40:14.994835+00:00"
+      "updatedAt": "2026-12-23T19:56:28.438512+00:00"
     },
     {
       "date": "2026-12-17",
@@ -139971,7 +139971,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-23T13:40:14.994835+00:00",
+    "completedAt": "2026-12-23T19:56:28.438512+00:00",
     "windowStart": "2026-12-22T09:00:00+08:00",
     "windowEnd": "2026-12-23T09:00:00+08:00",
     "sources": [
@@ -139988,11 +139988,11 @@
       {
         "name": "OpenAI",
         "ok": true,
-        "count": 1490,
+        "count": 1491,
         "matched": 1,
         "missingDate": 0,
         "outsideWindow": 1473,
-        "latestEntryAt": "2026-12-22T19:00:00+00:00",
+        "latestEntryAt": "2026-12-23T00:00:00+00:00",
         "feedPublishedAt": ""
       },
       {
@@ -140009,10 +140009,10 @@
         "name": "Cisco",
         "ok": true,
         "count": 9,
-        "matched": 0,
+        "matched": 1,
         "missingDate": 0,
-        "outsideWindow": 9,
-        "latestEntryAt": "2026-12-15T14:24:54+00:00",
+        "outsideWindow": 7,
+        "latestEntryAt": "2026-12-23T19:49:09+00:00",
         "feedPublishedAt": ""
       },
       {
@@ -140081,8 +140081,8 @@
     "mode": "rss-with-pending-cache",
     "addedByIssue": {},
     "collectorVersion": 2,
-    "pendingItems": 656,
+    "pendingItems": 657,
     "scanStart": "2026-12-16T09:00:00+08:00",
-    "scanEnd": "2026-12-23T13:40:14.994835+00:00"
+    "scanEnd": "2026-12-23T19:56:28.438512+00:00"
   }
 }

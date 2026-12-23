@@ -19914,5 +19914,34 @@
     ],
     "automatic": true,
     "_published": "2026-12-23T00:00:00-05:00"
+  },
+  {
+    "id": "feed-434228ccbaaffc28",
+    "title": "NoteStradamus: Notes to Predict Closed LLM Behavior",
+    "category": "工程",
+    "topics": [
+      "foundation-models"
+    ],
+    "source": "Cisco",
+    "publishedDate": "2026-12-24",
+    "importance": 3,
+    "summary": "原文摘要节选：Why interpretability matters Before relying on an LLM’s answer, it helps to know whether the input is…",
+    "why": "仅自动整理来源，不生成研究判断。",
+    "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+    "points": [
+      "RSS 发布时间：2026-12-24T03:49:09+08:00"
+    ],
+    "tags": [
+      "基座模型研究"
+    ],
+    "evidence": "自动采集 · 未人工核验",
+    "links": [
+      {
+        "label": "阅读原始来源",
+        "url": "https://blogs.cisco.com/ai/notestradamus-notes-to-predict-closed-llm-behavior"
+      }
+    ],
+    "automatic": true,
+    "_published": "2026-12-23T19:49:09+00:00"
   }
 ]
