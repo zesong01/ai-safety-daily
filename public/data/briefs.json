@@ -1,6 +1,2626 @@
 {
   "issues": [
     {
+      "date": "2026-12-23",
+      "title": "2026-12-23 AI 研究日报",
+      "intro": "收录 Safety、Deep Learning、RL 与基座模型研究；保留原文标题与短摘要，不生成中文分析。",
+      "window": "2026-12-22 09:00 — 2026-12-23 09:00（北京时间；RSS 发布时间）",
+      "note": "自动采集不等于人工核验。arXiv 以 RSS 公告时间筛选，不把它称为首次投稿时间。",
+      "articles": [
+        {
+          "id": "feed-405742c61e44c0a9",
+          "title": "Bringing real-time security oversight to AI agents",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "Google DeepMind",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：An early assessment of Google DeepMind’s built-in security oversight agent.",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+          "points": [
+            "RSS 发布时间：2026-12-22T22:02:46+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Agent",
+            "AI Security"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-bcb138e2775990be",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "category": "工程",
+          "topics": [
+            "safety"
+          ],
+          "source": "OpenAI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：OpenAI uses safety cases to decide when to start or pause a training run. We explain…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+          "points": [
+            "RSS 发布时间：2026-12-22T20:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Alignment",
+            "AI Safety",
+            "AI Control"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://openai.com/index/openai-safety-cases-update"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-e60c249c3f8a0ed8",
+          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl",
+            "foundation-models"
+          ],
+          "source": "METR",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+          "points": [
+            "RSS 发布时间：2026-12-22T16:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "基座模型研究",
+            "Agent",
+            "Alignment",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-146bc331f00b0609",
+          "title": "Summary of METR's review of evidence regarding Amazon Ergo",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl",
+            "foundation-models"
+          ],
+          "source": "METR",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：Note: Amazon reviewed this post prior to publication and provided feedback around our description of…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+          "points": [
+            "RSS 发布时间：2026-12-22T16:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "基座模型研究",
+            "Agent",
+            "Alignment",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://metr.org/blog/2026-12-22-amazon-ergo"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-e6aa5cacfc1151f5",
+          "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl",
+            "foundation-models"
+          ],
+          "source": "METR",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4)…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 厂商公告或演示不等于独立验证，也不等于真实事故。",
+          "points": [
+            "RSS 发布时间：2026-12-22T16:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "基座模型研究",
+            "Agent",
+            "Alignment",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-69e1e393569539a1",
+          "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "Agent",
+            "Alignment",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31455"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-2077213345026017",
+          "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31466"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-a04cc5d17287a7cc",
+          "title": "Directed open-endedness: a framework for inhabitable stories",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31511"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-eb81d036c47e5a0d",
+          "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention,…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31537"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3ed56d0f0e6bc61a",
+          "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31555"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3a4afcaaf6841fc3",
+          "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究",
+            "Agent",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31562"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-1cde9ce9fe81f088",
+          "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31608"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-2dcc68662e248c05",
+          "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31632v1 Announce Type: new Abstract: We…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31632"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-aafc5a3330dc3dcf",
+          "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31674v1 Announce Type: new Abstract: Predicting how the dynamic world evolves in response to robotic actions…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31674"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-92ae8034fae60210",
+          "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31696v1 Announce Type: new Abstract: Membership inference attacks on language models detect whether…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31696"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-7474223c92637fc9",
+          "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31742v1 Announce Type: new Abstract: We study how a language agent improves its…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31742"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-ebce135f05fbdb14",
+          "title": "Prompt Injection That Survives Recovery in LLM Agents",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.CR",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31782v1 Announce Type: cross Abstract: Prompt injection is unlikely to be fully prevented, so agent deployments…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "Agent",
+            "Prompt Injection"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31782"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-80b7fa39931e7c86",
+          "title": "When ChatGPT Calls You \"My Love\": Analyzing Personal Address Terms in Naturalistic Human-AI Conversations",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31799v1 Announce Type: new Abstract: People often use personal address…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31799"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-7db57c7f27fe2a4c",
+          "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31800v1 Announce Type: new Abstract: A robotic agent that continually learns new tasks…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "RL",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31800"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-e85c458b636b9e52",
+          "title": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31805v1 Announce Type: new Abstract: Real-world flow networks are only partially observed. Sensors are…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "AI Control"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31805"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-6702192040dd7f32",
+          "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31832v1 Announce Type: new Abstract: Large language model (LLM) agents can…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31832"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-90dd7823617bb3a0",
+          "title": "Hierarchical Gradient-Informed Reinforcement Learning for Scalable and Partially Observable Dynamic Resource Allocation",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31847v1 Announce Type: new Abstract: Dynamic resource allocation problems (DRAPs) arise in…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31847"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-929ac3aaa7f8040d",
+          "title": "DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31885v1 Announce Type: new Abstract: Visually rich document question answering requires…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31885"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-05deee722bc4203b",
+          "title": "Skill2Env: Reinforcing Agents with Collective Skills",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31936v1 Announce Type: new Abstract: We introduce Skill2Env, a human-aligned and scalable data recipe for modern agentic RL.…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "Agent",
+            "Alignment",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31936"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-7cc1fbd203bd9145",
+          "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31967v1 Announce Type: new Abstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "Agent",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31967"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-623675097f0a6ac8",
+          "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+          "category": "研究",
+          "topics": [
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31979v1 Announce Type: new Abstract: Fine-tuning is widely used to adapt large…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31979"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-e1a347e9df1ad979",
+          "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32030v1 Announce Type: new Abstract: Medication recommendation aims to support accurate, safe, and personalized prescribing from…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "Agent",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32030"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-ddcbc1dff289b632",
+          "title": "Learning Composable Transition Representations for Visual Navigation",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32110v1 Announce Type: new Abstract: What latent representation should an image-goal navigation policy use? Direct visual policies…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32110"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-8315389ba65bcdd4",
+          "title": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32176v1 Announce Type: new Abstract: Looped language models reuse a weight-tied block across recurrent steps,…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "AI Safety",
+            "Prompt Injection"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32176"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-97dbae4e261ecd70",
+          "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32186v1 Announce Type: new Abstract: Hybrid language models interleave fixed-size linear recurrence with…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32186"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-2038174d5dcfbc00",
+          "title": "GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32310v1 Announce Type: new Abstract: Training multi-turn VLM agents from environment feedback remains challenging because outcome…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32310"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-5311617c083e596b",
+          "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32448v1 Announce…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Deep Learning",
+            "AI Control"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32448"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-4d893ccbef0683ed",
+          "title": "Modeling Temporal and Semantic Contradictions in Bangla YouTube Clickbait",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32483v1 Announce Type: new Abstract: Clickbait detection is well studied for text headlines and, more…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32483"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-53c5fd8eb9dfb32f",
+          "title": "GainMasque: Auditing Masked Retrieval Gains and Repairing Evidence Integration",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32568v1 Announce Type: new Abstract: Incorrect information can undermine content quality, veracity, and integrity, and…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "Alignment"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32568"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-de4b0deada8a3335",
+          "title": "What Can Vision-Language Models Assess from Work Zone Drive-By Video? A Checklist-Oriented Inspection Capability Analysis",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32739v1 Announce Type: new Abstract: Work zone inspection remains…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "AI Safety",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32739"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-2655969bb2e60060",
+          "title": "From Digits to Operands: The Granularity of Information Routing in Transformer Arithmetic",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33168v1 Announce Type: new Abstract: When an attention head reads a number,…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33168"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3b0509a20e9a5806",
+          "title": "Assurance-Driven Decomposition of ML-Enabled Systems: A Collaborative Framework for Verifiable Intermediate Outputs in High-Stakes Human-in-the-Loop Domains",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33526v1 Announce Type: new Abstract: Machine-learning (ML) components…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "AI Control"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33526"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3708ef422b1f6304",
+          "title": "Learning to Decompose and Act: Landmark-Based Manager--Worker Policies for Generalized Planning at Scale",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33585v1 Announce Type: new Abstract: Learning policies on small tasks that…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "RL"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33585"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3de17d64797907a8",
+          "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33656v1 Announce Type: new Abstract: Text-code embeddings underpin modern code intelligence systems, but progress in…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33656"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-d79d7f6ba3378ecb",
+          "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33673v1 Announce Type: new Abstract: Learning traffic signal control…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33673"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-c179f2589fe8fad8",
+          "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33738v1 Announce Type: new Abstract: General multimodal competence can coexist with weak local perception, temporal…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "AI Safety",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33738"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3739ab6eec962b9f",
+          "title": "Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33814v1 Announce Type: new Abstract: Commercial AI-phone agents turn natural-language requests into effects across applications.…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Agent",
+            "AI Security",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33814"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3f152c9c024c0f4e",
+          "title": "Transferring EEG-Aligned Visual Geometry to Unseen Concepts",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33841v1 Announce Type: new Abstract: Neural supervision can reshape visual representations to align with human neural responses,…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Deep Learning",
+            "基座模型研究",
+            "Alignment",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33841"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-230b8dbadefa0bfd",
+          "title": "Sociotechnical epidemiology: a proposed glossary for population-based inquiry and governance",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33842v1 Announce Type: new Abstract: Epidemiological approaches have been applied to technological phenomena, including…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "AI Security"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33842"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-60fd360b583a0677",
+          "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.MA",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33857v1 Announce Type: cross Abstract: Would AI agents trade off economic…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Agent",
+            "Alignment",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33857"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-9b4b7c84be38092a",
+          "title": "Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33897v1 Announce Type: new Abstract:…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Deep Learning",
+            "Alignment",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33897"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-f412e2450f338d05",
+          "title": "Spiking Integrated Diffusion Distillation with Memory Consolidation Enhancement",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33929v1 Announce Type: new Abstract: Spiking mechanisms are a fundamental property of biological neurons, and they…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33929"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-efdda8537ba5cbdf",
+          "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33934v1 Announce Type: new Abstract: Tool-using LLM agents can violate safety constraints while pursuing…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "Agent",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33934"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-fc93d70c2c4edd98",
+          "title": "Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33999v1 Announce Type: new Abstract: External memories enable large language model agents…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33999"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-7cff710fe922d1ba",
+          "title": "PDE-Codesign: A Unified Framework for Joint Design-Control Optimization in PDE-Governed Systems",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34102v1 Announce Type: new Abstract: Design and control are two fundamental means for…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34102"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-9dc55c4362658d37",
+          "title": "Preference Optimization for LLM-Native Music Recommendation",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34227v1 Announce Type: new Abstract: Recommending music for content creation is highly challenging due to extreme reward sparsity.…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34227"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-c5e896199f6bccfc",
+          "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.CL",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34295v1 Announce Type: cross Abstract: Can a language model recognize when…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Evaluation",
+            "AI Control"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34295"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-53770e506115408c",
+          "title": "ZymPro: Transition-Aware Generative Modeling of Enzymatic Reaction Processes",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34323v1 Announce Type: new Abstract: Enzymatic reactions are fundamental to biological processes and underpin a wide…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34323"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-327396acec7274ec",
+          "title": "Selective Privileged Alignment for Faithful UI Generation",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34361v1 Announce Type: new Abstract: UI generation enables models to organize information into interfaces tailored to user…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Alignment"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34361"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-cb54997f0375bbc6",
+          "title": "Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34419v1 Announce Type: new Abstract: Text-to-video (T2V) diffusion models exhibit large seed-dependent quality variation,…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34419"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-b41b9a61d7dc16ab",
+          "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34425v1 Announce Type: new Abstract: Memory-based search agents compress interaction histories into compact memories, limiting context…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34425"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-7078c1dd225e09e9",
+          "title": "Ichnia: From General to Medical Deep Research",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34550v1 Announce Type: new Abstract: Deep research agents search iteratively to answer factual questions or synthesize evidence…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "Agent",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34550"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-30bd708f9c1a1d4b",
+          "title": "PAMI-Net: Prototype Alignment and Multimodal Interaction for Cross-Subject EEG--Eye Emotion Recognition",
+          "category": "研究",
+          "topics": [
+            "safety"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34568v1 Announce Type: new Abstract: Electroencephalography (EEG) and eye-tracking signals provide complementary information…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Alignment"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34568"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-3892c2ff5b07a5a7",
+          "title": "Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34794v1 Announce Type: new Abstract: Search-query moderation requires a model to distinguish harmful requests from legitimate searches…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "Alignment",
+            "AI Safety"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34794"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-90178f2cb8c4206d",
+          "title": "Reading Other Agents through a Self-Learned Forward Model: A Minimal Case of Submentalizing",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34864v1 Announce Type: new Abstract: An agent that models its own…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34864"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-dd038d7b0094067c",
+          "title": "From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34982v1 Announce Type: new Abstract: Contemporary artificial intelligence (AI) spans distinct paradigms…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34982"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-c7e5da7ebc747623",
+          "title": "STR-Bamba: A Hybrid Encoder-Decoder Foundation Model Unifying Molecular String Representations",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.35090v1 Announce Type: new Abstract: Most chemical language models are trained on a single…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Deep Learning",
+            "基座模型研究",
+            "Alignment"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.35090"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-6b78e6dc6371cffc",
+          "title": "Persona as a Construct-Indexed Basis: A Conceptual Framework and a Scoping Review for the Interpretability and Safety of Large Language Models",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.35118v1 Announce Type:…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "基座模型研究",
+            "AI Safety",
+            "AI Control"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.35118"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-d4a0fd96ea29dbf0",
+          "title": "Monitoring Reward Hacking in Preference Training and Coding RL",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.35224v1 Announce Type: new Abstract: We study whether language-model monitors can distinguish policies trained with…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "RL",
+            "基座模型研究",
+            "Alignment",
+            "AI Control"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.35224"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-77005aef9d8027cb",
+          "title": "Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.35256v1 Announce Type: new Abstract: Simulation question answering (QA) tests how…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.35256"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-d0df065139b06a07",
+          "title": "Do World Models Simulate Time Internally?",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.35304v1 Announce Type: new Abstract: A world model can predict the outcome of an entire plan in one…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.35304"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-846b813b11dada9e",
+          "title": "Agentic AI in System Identification: An Extensive Benchmark Study",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.35346v1 Announce Type: new Abstract: Agents based on large language models are increasingly used to…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究",
+            "Agent",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.35346"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-58523805a237661f",
+          "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.35479v1 Announce Type: new Abstract: The Darwin G\\\"odel Machine…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.35479"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-838edf645900574a",
+          "title": "DeepGrasp: An All-in-One Deep Learning Reconstruction Framework for Highly Accelerated Time-Resolved 4D Radial MRI",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31532v1 Announce Type: cross Abstract: Purpose: To develop DeepGrasp, an…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31532"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-be40f3357e22fa98",
+          "title": "QHDM: Quantum Hidden Diffusion Watermarking with Variational Quantum Bottleneck",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31606v1 Announce Type: cross Abstract: Watermarking biometric images imposes a constraint ignored by general-purpose methods:…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31606"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-5392b54305e8ce78",
+          "title": "TIVI: Internalizing Visual Inspection through Tool-Guided Exploration for AI-Generated Image Detection",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.31972v1 Announce Type: cross Abstract: As AI-generated images become increasingly realistic, reliable detection…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.31972"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-976148d000332820",
+          "title": "COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.CL",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32342v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used by students and…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32342"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-c82cadac17a2b470",
+          "title": "CLV-ID: Cross-Lingual Verification for Detecting AI-Generated Text Forgeries in Multilingual Identity Documents",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32357v1 Announce Type: cross Abstract: AI-generated text forgery in identity documents is…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32357"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-ce30ae0edd357d69",
+          "title": "RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32389v1 Announce Type: cross Abstract: We introduce RADEO, a unified self-supervised foundation model…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32389"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-092b4315f108e250",
+          "title": "Ideogram 4.0 Technical Details: Open model at the forefront of design",
+          "category": "研究",
+          "topics": [
+            "safety",
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32393v1 Announce Type: cross Abstract: We present Ideogram 4.0, our first open-weight foundation…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Safety",
+            "Deep Learning",
+            "基座模型研究",
+            "Alignment"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32393"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-fa65f36238589a64",
+          "title": "Many Steps, One Pass: Latent Trajectory Simulation for Efficient LiDAR Scene Completion",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32394v1 Announce Type: cross Abstract: Diffusion-based LiDAR scene completion unlocks the potential…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32394"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-551622fe96ddc780",
+          "title": "Fractal learning resolves tumor microenvironments across spatial scales",
+          "category": "研究",
+          "topics": [
+            "deep-learning"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32586v1 Announce Type: cross Abstract: Multiplexed imaging captures the molecular heterogeneity of complex tissue structures across…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32586"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-d831e142b922d0f0",
+          "title": "Concept-Level Scaling Laws For Medical Text-to-Image Generative Models",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32625v1 Announce Type: cross Abstract: Text-to-image models may help address data scarcity in medical imaging, but…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "基座模型研究"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32625"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-1f7b269941f4ce2b",
+          "title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.32770v1 Announce Type: cross Abstract: Active perception requires determining where to move and how to orient…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Agent",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.32770"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-d57ba475dbb7325c",
+          "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33800v1 Announce Type: cross Abstract: In the digital world, general-purpose coding agents devise,…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33800"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-5591d7f972ddf150",
+          "title": "Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering",
+          "category": "研究",
+          "topics": [
+            "deep-learning",
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.33823v1 Announce Type: cross…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "Deep Learning",
+            "RL",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.33823"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-50a576b7782fc71f",
+          "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.CL",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34239v1 Announce Type: new Abstract: Compressing a large language model into…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34239"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-daef4be9f410da7e",
+          "title": "PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions",
+          "category": "研究",
+          "topics": [
+            "rl",
+            "foundation-models"
+          ],
+          "source": "arXiv cs.CR",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34308v1 Announce Type: new Abstract: Large language models (LLMs) are now built into applications and…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "基座模型研究",
+            "Agent"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34308"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-cb149782ff657561",
+          "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.CL",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34367v1 Announce Type: cross Abstract: Generative recommendation with explicit reasoning typically relies on sequence-level reinforcement learning,…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34367"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-1595252c4b7ae6f9",
+          "title": "A Comparative Review of Strategic Oscillation (SO) and Tabu Search (TS)-Based Methods with Adaptive Large Neighborhood Search (ALNS)",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34414v1 Announce Type: cross Abstract: We…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34414"
+            }
+          ],
+          "automatic": true
+        },
+        {
+          "id": "feed-d52302a22387b25d",
+          "title": "PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots",
+          "category": "研究",
+          "topics": [
+            "rl"
+          ],
+          "source": "arXiv cs.AI",
+          "publishedDate": "2026-12-22",
+          "importance": 3,
+          "summary": "原文摘要节选：arXiv:2612.34892v1 Announce Type: cross Abstract: Online multitask reinforcement learning (RL) offers a…",
+          "why": "仅自动整理来源，不生成研究判断。",
+          "limitations": "自动采集 RSS 元数据，未人工核验全文；分类来自关键词，不代表安全结论。 所示时间为 RSS 公告时间，不等于首次投稿时间；预印本不代表同行评审。",
+          "points": [
+            "RSS 发布时间：2026-12-22T13:00:00+08:00"
+          ],
+          "tags": [
+            "RL",
+            "Evaluation"
+          ],
+          "evidence": "自动采集 · 未人工核验",
+          "links": [
+            {
+              "label": "阅读原始来源",
+              "url": "https://arxiv.org/abs/2612.34892"
+            }
+          ],
+          "automatic": true
+        }
+      ],
+      "automatic": true,
+      "updatedAt": "2026-12-23T05:55:10.945385+00:00"
+    },
+    {
       "date": "2026-12-22",
       "title": "2026-12-22 AI 研究日报",
       "intro": "收录 Safety、Deep Learning、RL 与基座模型研究；保留原文标题与短摘要，不生成中文分析。",
@@ -2792,7 +5412,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-22T23:50:51.246266+00:00"
+      "updatedAt": "2026-12-23T05:55:10.945385+00:00"
     },
     {
       "date": "2026-12-19",
@@ -8310,7 +10930,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-22T23:50:51.246266+00:00"
+      "updatedAt": "2026-12-23T05:55:10.945385+00:00"
     },
     {
       "date": "2026-12-17",
@@ -137351,17 +139971,17 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-22T23:50:51.246266+00:00",
-    "windowStart": "2026-12-21T09:00:00+08:00",
-    "windowEnd": "2026-12-22T09:00:00+08:00",
+    "completedAt": "2026-12-23T05:55:10.945385+00:00",
+    "windowStart": "2026-12-22T09:00:00+08:00",
+    "windowEnd": "2026-12-23T09:00:00+08:00",
     "sources": [
       {
         "name": "METR",
         "ok": true,
         "count": 118,
-        "matched": 6,
+        "matched": 5,
         "missingDate": 0,
-        "outsideWindow": 111,
+        "outsideWindow": 112,
         "latestEntryAt": "2026-12-22T00:00:00-08:00",
         "feedPublishedAt": ""
       },
@@ -137371,7 +139991,7 @@
         "count": 1490,
         "matched": 1,
         "missingDate": 0,
-        "outsideWindow": 1467,
+        "outsideWindow": 1473,
         "latestEntryAt": "2026-12-22T19:00:00+00:00",
         "feedPublishedAt": ""
       },
@@ -137381,7 +140001,7 @@
         "count": 100,
         "matched": 1,
         "missingDate": 0,
-        "outsideWindow": 94,
+        "outsideWindow": 97,
         "latestEntryAt": "2026-12-22T14:02:46+00:00",
         "feedPublishedAt": ""
       },
@@ -137391,78 +140011,80 @@
         "count": 9,
         "matched": 0,
         "missingDate": 0,
-        "outsideWindow": 8,
+        "outsideWindow": 9,
         "latestEntryAt": "2026-12-15T14:24:54+00:00",
         "feedPublishedAt": ""
       },
       {
         "name": "arXiv cs.AI",
         "ok": true,
-        "count": 910,
-        "matched": 372,
+        "count": 0,
+        "matched": 0,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": "2026-12-22T00:00:00-05:00",
-        "feedPublishedAt": "Tue, 22 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": null,
+        "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CR",
         "ok": true,
-        "count": 158,
-        "matched": 55,
+        "count": 0,
+        "matched": 0,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": "2026-12-22T00:00:00-05:00",
-        "feedPublishedAt": "Tue, 22 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": null,
+        "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.MA",
         "ok": true,
-        "count": 63,
-        "matched": 24,
+        "count": 0,
+        "matched": 0,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": "2026-12-22T00:00:00-05:00",
-        "feedPublishedAt": "Tue, 22 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": null,
+        "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.LG",
         "ok": true,
         "count": 950,
-        "matched": 317,
+        "matched": 318,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": "2026-12-22T00:00:00-05:00",
-        "feedPublishedAt": "Tue, 22 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": "2026-12-23T00:00:00-05:00",
+        "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv stat.ML",
         "ok": true,
-        "count": 123,
-        "matched": 23,
+        "count": 0,
+        "matched": 0,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": "2026-12-22T00:00:00-05:00",
-        "feedPublishedAt": "Tue, 22 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": null,
+        "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CL",
         "ok": true,
-        "count": 419,
-        "matched": 178,
+        "count": 0,
+        "matched": 0,
         "missingDate": 0,
         "outsideWindow": 0,
-        "latestEntryAt": "2026-12-22T00:00:00-05:00",
-        "feedPublishedAt": "Tue, 22 Dec 2026 00:00:00 -0500"
+        "latestEntryAt": null,
+        "feedPublishedAt": "Wed, 23 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 0,
-    "omittedForLimit": 1,
+    "newItems": 86,
+    "omittedForLimit": 304,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {},
+    "addedByIssue": {
+      "2026-12-23": 86
+    },
     "collectorVersion": 2,
-    "pendingItems": 706,
-    "scanStart": "2026-12-15T09:00:00+08:00",
-    "scanEnd": "2026-12-22T23:50:51.246266+00:00"
+    "pendingItems": 318,
+    "scanStart": "2026-12-16T09:00:00+08:00",
+    "scanEnd": "2026-12-23T05:55:10.945385+00:00"
   }
 }
