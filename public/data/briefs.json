@@ -2909,7 +2909,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-25T05:54:33.480193+00:00"
+      "updatedAt": "2026-12-25T07:19:40.362563+00:00"
     },
     {
       "date": "2026-12-24",
@@ -5517,7 +5517,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-25T05:54:33.480193+00:00"
+      "updatedAt": "2026-12-25T07:19:40.362563+00:00"
     },
     {
       "date": "2026-12-23",
@@ -8137,7 +8137,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-25T05:54:33.480193+00:00"
+      "updatedAt": "2026-12-25T07:19:40.362563+00:00"
     },
     {
       "date": "2026-12-22",
@@ -10931,7 +10931,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-25T05:54:33.480193+00:00"
+      "updatedAt": "2026-12-25T07:19:40.362563+00:00"
     },
     {
       "date": "2026-12-19",
@@ -145490,7 +145490,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-25T05:54:33.480193+00:00",
+    "completedAt": "2026-12-25T07:19:40.362563+00:00",
     "windowStart": "2026-12-24T09:00:00+08:00",
     "windowEnd": "2026-12-25T09:00:00+08:00",
     "sources": [
@@ -145595,15 +145595,13 @@
         "feedPublishedAt": "Fri, 25 Dec 2026 00:00:00 -0500"
       }
     ],
-    "newItems": 97,
-    "omittedForLimit": 195,
+    "newItems": 0,
+    "omittedForLimit": 1,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {
-      "2026-12-25": 97
-    },
+    "addedByIssue": {},
     "collectorVersion": 2,
     "pendingItems": 275,
     "scanStart": "2026-12-18T09:00:00+08:00",
-    "scanEnd": "2026-12-25T05:54:33.480193+00:00"
+    "scanEnd": "2026-12-25T07:19:40.362563+00:00"
   }
 }
