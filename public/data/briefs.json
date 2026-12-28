@@ -8,7 +8,7 @@
       "note": "自动采集不等于人工核验。arXiv 以 RSS 公告时间筛选，不把它称为首次投稿时间。",
       "articles": [],
       "automatic": true,
-      "updatedAt": "2026-12-28T01:01:33.559996+00:00"
+      "updatedAt": "2026-12-28T07:40:18.276515+00:00"
     },
     {
       "date": "2026-12-27",
@@ -8338,7 +8338,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-28T01:01:33.559996+00:00"
+      "updatedAt": "2026-12-28T07:40:18.276515+00:00"
     },
     {
       "date": "2026-12-23",
@@ -10958,7 +10958,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2026-12-28T01:01:33.559996+00:00"
+      "updatedAt": "2026-12-28T07:40:18.276515+00:00"
     },
     {
       "date": "2026-12-22",
@@ -148311,7 +148311,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2026-12-28T01:01:33.559996+00:00",
+    "completedAt": "2026-12-28T07:40:18.276515+00:00",
     "windowStart": "2026-12-27T09:00:00+08:00",
     "windowEnd": "2026-12-28T09:00:00+08:00",
     "sources": [
@@ -148363,7 +148363,7 @@
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 27 Dec 2026 00:00:00 -0500"
+        "feedPublishedAt": "Mon, 28 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CR",
@@ -148373,7 +148373,7 @@
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 27 Dec 2026 00:00:00 -0500"
+        "feedPublishedAt": "Mon, 28 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.MA",
@@ -148383,7 +148383,7 @@
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 27 Dec 2026 00:00:00 -0500"
+        "feedPublishedAt": "Mon, 28 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.LG",
@@ -148393,7 +148393,7 @@
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 27 Dec 2026 00:00:00 -0500"
+        "feedPublishedAt": "Mon, 28 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv stat.ML",
@@ -148403,7 +148403,7 @@
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 27 Dec 2026 00:00:00 -0500"
+        "feedPublishedAt": "Mon, 28 Dec 2026 00:00:00 -0500"
       },
       {
         "name": "arXiv cs.CL",
@@ -148413,7 +148413,7 @@
         "missingDate": 0,
         "outsideWindow": 0,
         "latestEntryAt": null,
-        "feedPublishedAt": "Sun, 27 Dec 2026 00:00:00 -0500"
+        "feedPublishedAt": "Mon, 28 Dec 2026 00:00:00 -0500"
       }
     ],
     "newItems": 0,
@@ -148423,6 +148423,6 @@
     "collectorVersion": 2,
     "pendingItems": 0,
     "scanStart": "2026-12-21T09:00:00+08:00",
-    "scanEnd": "2026-12-28T01:01:33.559996+00:00"
+    "scanEnd": "2026-12-28T07:40:18.276515+00:00"
   }
 }
