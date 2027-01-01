@@ -2777,7 +2777,7 @@
         }
       ],
       "automatic": true,
-      "updatedAt": "2027-01-01T07:50:18.271121+00:00"
+      "updatedAt": "2027-01-01T16:38:58.317300+00:00"
     },
     {
       "date": "2026-12-31",
@@ -156644,7 +156644,7 @@
     "recheck": "hourly"
   },
   "collection": {
-    "completedAt": "2027-01-01T07:50:18.271121+00:00",
+    "completedAt": "2027-01-01T16:38:58.317300+00:00",
     "windowStart": "2026-12-31T09:00:00+08:00",
     "windowEnd": "2027-01-01T09:00:00+08:00",
     "sources": [
@@ -156749,15 +156749,13 @@
         "feedPublishedAt": "Fri, 01 Jan 2027 00:00:00 -0500"
       }
     ],
-    "newItems": 91,
-    "omittedForLimit": 192,
+    "newItems": 0,
+    "omittedForLimit": 0,
     "mode": "rss-with-pending-cache",
-    "addedByIssue": {
-      "2027-01-01": 91
-    },
+    "addedByIssue": {},
     "collectorVersion": 2,
     "pendingItems": 258,
     "scanStart": "2026-12-25T09:00:00+08:00",
-    "scanEnd": "2027-01-01T07:50:18.271121+00:00"
+    "scanEnd": "2027-01-01T16:38:58.317300+00:00"
   }
 }
